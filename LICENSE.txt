@@ -1,0 +1,13 @@
+ChazMiner License
+
+Copyright © 2026 windyrunx. All rights reserved.
+
+This software may be used only for lawful cryptocurrency mining on hardware or systems that you own or are authorized to use. You are solely responsible for complying with all applicable laws, regulations, network rules and third-party terms.
+
+All embedded or precompiled GPU binaries and machine code distributed with ChazMiner are proprietary. They may be executed only as part of an official or otherwise expressly authorized ChazMiner release.
+
+Extracting, copying, modifying, reverse engineering, decompiling, disassembling, redistributing, sublicensing, selling, publishing, incorporating into another product or otherwise using these binaries without prior written permission from the copyright holder is prohibited, except where applicable law provides otherwise.
+
+Third-party components remain subject to their respective licenses, listed in THIRD-PARTY-NOTICES.txt in each release package.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
