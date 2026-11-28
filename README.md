@@ -15,7 +15,7 @@
 
 <br>
 
-ChazMiner is a fast, modern GPU miner tuned for more hash per watt. It's built with Rust and CUDA and ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
+ChazMiner ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
 
 I'm a solo developer, and I test ChazMiner on my own mining rigs. I focus on sustained hashrate, power draw, and pool-accepted shares.
 
