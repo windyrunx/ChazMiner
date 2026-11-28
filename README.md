@@ -15,9 +15,9 @@
 
 <br>
 
-ChazMiner ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
+ChazMiner is an optimized cryptocurrency mining software. ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
 
-I'm a solo developer, and I test ChazMiner on my own mining rigs. I focus on sustained hashrate, power draw, and pool-accepted shares.
+I'm a solo developer, and I test ChazMiner on my own mining rigs. I focus on sustained hashrate, power draw, and pool-accepted shares. Developer fee is 1%.
 
 - **Automatic GPU tuning profiles.** ChazMiner picks a kernel for each card and respects the clocks and power limits you set.
 - **HiveOS-ready.** Add the custom miner to your flight sheet and use your own pool, wallet, and worker name.
