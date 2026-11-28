@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">A fast, modern cryptocurrency mining software fined tuned for more hash per watt.</h3>
+<h3 align="center">A fast, modern cryptocurrency mining software.</h3>
 
 <p align="center">
   <a href="https://github.com/windyrunx/ChazMiner/releases"><b>Download</b></a> &nbsp;·&nbsp;
