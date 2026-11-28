@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">A fast, modern GPU miner tuned for more hash per watt.</h3>
+<h3 align="center">A fast, modern cryptocurrency mining software fined tuned for more hash per watt.</h3>
 
 <p align="center">
   <a href="https://github.com/windyrunx/ChazMiner/releases"><b>Download</b></a> &nbsp;·&nbsp;
@@ -15,7 +15,7 @@
 
 <br>
 
-ChazMiner is an optimized cryptocurrency mining software. ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
+ChazMiner is an optimized cryptocurrency mining software. It ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
 
 I'm a solo developer, and I test ChazMiner on my own mining rigs. I focus on sustained hashrate, power draw, and pool-accepted shares. Developer fee is 1%.
 
