@@ -15,12 +15,11 @@
 
 <br>
 
-ChazMiner is an optimized cryptocurrency mining software. It ships as a single program: point it at your pool, add your wallet, and it gets to work on every card in the rig. Support for other algorithms and GPU architectures will be added soon.
+ChazMiner is a GPU cryptocurrency miner built for sustained performance and power efficiency. It ships as a single executable. Point it at your pool, enter your wallet address, and it gets to work on every supported GPU in your rig.
 
-I'm a solo developer, and I test ChazMiner on my own mining rigs. I focus on sustained hashrate, power draw, and pool-accepted shares. Developer fee is 1%.
 
-- **Automatic GPU tuning profiles.** ChazMiner picks a kernel for each card and respects the clocks and power limits you set.
-- **HiveOS-ready.** Add the custom miner to your flight sheet and use your own pool, wallet, and worker name.
+Automatic kernel selection. ChazMiner picks a kernel for each GPU and respects the clocks and power limits you set.
+HiveOS-ready. Add ChazMiner as a custom miner in your flight sheet and enter your own pool, wallet address, and worker name.
 
 
 ## Hardware
@@ -29,11 +28,11 @@ ChazMiner currently supports **NVIDIA GeForce RTX 50-series** cards with driver 
 
 ## What's next
 
-More algorithms support for more NVIDIA generations, and continued performance work. Progress is shared on [Discord](https://discord.gg/4aCZM7BdC).
+I’m working on more mining algorithms, support for more NVIDIA generations, and better hashrate per watt. Follow development on Discord.
 
 ## Support
 
-Questions, bug reports and ideas are welcome on [Discord](https://discord.gg/4aCZM7BdC) or at **chazminer@protonmail.com**.
+Questions, bug reports, and ideas are welcome. Reach me on Discord or by email at chazminer@protonmail.com.
 
 ## License
 
