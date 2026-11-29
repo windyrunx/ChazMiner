@@ -18,7 +18,7 @@
 ChazMiner is a GPU cryptocurrency miner built for sustained performance and power efficiency. It ships as a single executable. Point it at your pool, enter your wallet address, and it gets to work on every supported GPU in your rig.
 
 
-Automatic kernel selection. ChazMiner picks a kernel for each GPU and respects the clocks and power limits you set.
+ChazMiner picks a kernel for each GPU and respects the clocks and power limits you set.
 HiveOS-ready. Add ChazMiner as a custom miner in your flight sheet and enter your own pool, wallet address, and worker name.
 
 
