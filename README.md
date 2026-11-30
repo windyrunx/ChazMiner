@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header_dark.png">
-    <img src="assets/header_light.png" alt="ChazMiner" width="720">
-  </picture>
-</p>
+<p align="center"><img src="assets/logo.png" alt="ChazMiner" width="600"></p>
 
 <h3 align="center">A fast, modern cryptocurrency mining software.</h3>
 
