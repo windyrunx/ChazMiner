@@ -16,6 +16,10 @@ ChazMiner is a GPU cryptocurrency miner built for sustained performance and powe
 ChazMiner automatically selects the right kernel for each GPU while respecting your clock settings and power limits. Fully compatible with HiveOS & Linux, simply add ChazMiner as a custom miner to your flight sheet, enter your pool, wallet address, and worker name, and start mining.
 
 
+## Supported coins
+
+As of now, ChazMiner supports one coin: **Pearl (PRL)**, using the PearlHash algorithm. More coins will be added in future releases.
+
 ## Hardware
 
 ChazMiner supports **NVIDIA GeForce RTX 50-series** and **RTX 30-series** cards with driver **575 or newer**, including rigs that mix both. RTX 40 support is planned, and AMD and Intel cards may follow.
