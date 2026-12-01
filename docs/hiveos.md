@@ -2,7 +2,7 @@
 
 ChazMiner runs on HiveOS as a **custom miner**. HiveOS downloads and installs it from the release link when you apply the flight sheet.
 
-This release targets NVIDIA GeForce RTX 50-series (Blackwell) GPUs and needs NVIDIA driver 575 or newer.
+This release targets NVIDIA GeForce RTX 50-series (Blackwell) and RTX 30-series (Ampere) GPUs, including rigs that mix both, and needs NVIDIA driver 575 or newer.
 
 ## 1. Add your Pearl wallet
 

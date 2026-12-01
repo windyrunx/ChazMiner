@@ -19,7 +19,7 @@ HiveOS-ready. Add ChazMiner as a custom miner in your flight sheet and enter you
 
 ## Hardware
 
-ChazMiner currently supports **NVIDIA GeForce RTX 50-series** cards with driver **575 or newer**. RTX 40 and RTX 30 support is planned and coming very soon, and AMD and Intel cards may follow.
+ChazMiner supports **NVIDIA GeForce RTX 50-series** and **RTX 30-series** cards with driver **575 or newer**, including rigs that mix both. RTX 40 support is planned, and AMD and Intel cards may follow.
 
 ## What's next
 
